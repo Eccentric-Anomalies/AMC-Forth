@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Double
 {
     [GlobalClass]
-    public partial class DNegate : Forth.Words
+    public partial class DNegate : Forth.BuiltInWord
     {
         public DNegate(AMCForth forth, string wordset)
             : base(forth, wordset)

@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.File
 {
     [GlobalClass]
-    public partial class IncludeFile : Forth.Words
+    public partial class IncludeFile : Forth.BuiltInWord
     {
         public IncludeFile(AMCForth forth, string wordset)
             : base(forth, wordset)

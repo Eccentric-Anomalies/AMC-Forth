@@ -4,7 +4,7 @@ using Godot;
 namespace Forth.AMCExt
 {
     [GlobalClass]
-    public partial class PTimer : Forth.Words
+    public partial class PTimer : Forth.BuiltInWord
     {
         public PTimer(AMCForth forth, string wordset)
             : base(forth, wordset)

@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Double
 {
     [GlobalClass]
-    public partial class DEquals : Forth.Words
+    public partial class DEquals : Forth.BuiltInWord
     {
         public DEquals(AMCForth forth, string wordset)
             : base(forth, wordset)

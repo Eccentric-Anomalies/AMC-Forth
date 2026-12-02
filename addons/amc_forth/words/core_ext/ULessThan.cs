@@ -3,9 +3,9 @@ using Godot;
 namespace Forth.CoreExt
 {
     [GlobalClass]
-    public partial class ULessThan : Forth.Words
+    public partial class UGreaterThan : Forth.BuiltInWord
     {
-        public ULessThan(AMCForth forth, string wordset)
+        public UGreaterThan(AMCForth forth, string wordset)
             : base(forth, wordset)
         {
             Name = "U>";

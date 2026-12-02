@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class PlusLoop : Forth.Words
+    public partial class PlusLoop : Forth.BuiltInWord
     {
         public PlusLoop(AMCForth forth, string wordset)
             : base(forth, wordset)

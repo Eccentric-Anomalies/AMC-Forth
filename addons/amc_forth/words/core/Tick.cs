@@ -4,7 +4,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class Tick : Forth.Words
+    public partial class Tick : Forth.BuiltInWord
     {
         public Tick(AMCForth forth, string wordset)
             : base(forth, wordset)

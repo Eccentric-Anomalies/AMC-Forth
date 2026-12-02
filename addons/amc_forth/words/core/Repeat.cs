@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class Repeat : Forth.Words
+    public partial class Repeat : Forth.BuiltInWord
     {
         public Repeat(AMCForth forth, string wordset)
             : base(forth, wordset)

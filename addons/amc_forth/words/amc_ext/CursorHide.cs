@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.AMCExt
 {
     [GlobalClass]
-    public partial class CursorHide : Forth.Words
+    public partial class CursorHide : Forth.BuiltInWord
     {
         public CursorHide(AMCForth forth, string wordset)
             : base(forth, wordset)

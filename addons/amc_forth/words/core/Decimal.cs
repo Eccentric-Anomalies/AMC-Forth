@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class Decimal : Forth.Words
+    public partial class Decimal : Forth.BuiltInWord
     {
         public Decimal(AMCForth forth, string wordset)
             : base(forth, wordset)

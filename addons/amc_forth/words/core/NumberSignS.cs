@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class NumberSignS : Forth.Words
+    public partial class NumberSignS : Forth.BuiltInWord
     {
         public NumberSignS(AMCForth forth, string wordset)
             : base(forth, wordset)

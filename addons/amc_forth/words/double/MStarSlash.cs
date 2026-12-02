@@ -5,7 +5,7 @@ using Godot;
 namespace Forth.Double
 {
     [GlobalClass]
-    public partial class MStarSlash : Forth.Words
+    public partial class MStarSlash : Forth.BuiltInWord
     {
         public MStarSlash(AMCForth forth, string wordset)
             : base(forth, wordset)

@@ -7,7 +7,7 @@ using Godot.Collections;
 namespace Forth.String
 {
     [GlobalClass]
-    public partial class Compare : Forth.Words
+    public partial class Compare : Forth.BuiltInWord
     {
         public Compare(AMCForth forth, string wordset)
             : base(forth, wordset)

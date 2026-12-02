@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Double
 {
     [GlobalClass]
-    public partial class TwoVariable : Forth.Words
+    public partial class TwoVariable : Forth.BuiltInWord
     {
         public TwoVariable(AMCForth forth, string wordset)
             : base(forth, wordset)

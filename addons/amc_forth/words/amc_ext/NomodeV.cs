@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.AMCExt
 {
     [GlobalClass]
-    public partial class NomodeV : Forth.Words
+    public partial class NomodeV : Forth.BuiltInWord
     {
         public NomodeV(AMCForth forth, string wordset)
             : base(forth, wordset)

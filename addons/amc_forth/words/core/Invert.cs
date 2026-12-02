@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class Invert : Forth.Words
+    public partial class Invert : Forth.BuiltInWord
     {
         public Invert(AMCForth forth, string wordset)
             : base(forth, wordset)

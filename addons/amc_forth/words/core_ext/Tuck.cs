@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.CoreExt
 {
     [GlobalClass]
-    public partial class Tuck : Forth.Words
+    public partial class Tuck : Forth.BuiltInWord
     {
         public Tuck(AMCForth forth, string wordset)
             : base(forth, wordset)

@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.AMCExt
 {
     [GlobalClass]
-    public partial class PushXY : Forth.Words
+    public partial class PushXY : Forth.BuiltInWord
     {
         public PushXY(AMCForth forth, string wordset)
             : base(forth, wordset)

@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.CoreExt
 {
     [GlobalClass]
-    public partial class Hex : Forth.Words
+    public partial class Hex : Forth.BuiltInWord
     {
         public Hex(AMCForth forth, string wordset)
             : base(forth, wordset)

@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class RightBracket : Forth.Words
+    public partial class RightBracket : Forth.BuiltInWord
     {
         public RightBracket(AMCForth forth, string wordset)
             : base(forth, wordset)

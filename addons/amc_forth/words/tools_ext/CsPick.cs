@@ -4,7 +4,7 @@ using Godot.Collections;
 namespace Forth.ToolsExt
 {
     [GlobalClass]
-    public partial class CsPick : Forth.Words
+    public partial class CsPick : Forth.BuiltInWord
     {
         public CsPick(AMCForth forth, string wordset)
             : base(forth, wordset)

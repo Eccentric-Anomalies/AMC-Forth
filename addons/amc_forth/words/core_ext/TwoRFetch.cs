@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.CoreExt
 {
     [GlobalClass]
-    public partial class TwoRFetch : Forth.Words
+    public partial class TwoRFetch : Forth.BuiltInWord
     {
         public TwoRFetch(AMCForth forth, string wordset)
             : base(forth, wordset)

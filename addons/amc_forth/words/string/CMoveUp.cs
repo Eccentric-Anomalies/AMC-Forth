@@ -4,7 +4,7 @@ using Godot.Collections;
 namespace Forth.String
 {
     [GlobalClass]
-    public partial class CMoveUp : Forth.Words
+    public partial class CMoveUp : Forth.BuiltInWord
     {
         public CMoveUp(AMCForth forth, string wordset)
             : base(forth, wordset)

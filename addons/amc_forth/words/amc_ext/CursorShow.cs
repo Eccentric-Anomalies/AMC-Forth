@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.AMCExt
 {
     [GlobalClass]
-    public partial class CursorShow : Forth.Words
+    public partial class CursorShow : Forth.BuiltInWord
     {
         public CursorShow(AMCForth forth, string wordset)
             : base(forth, wordset)

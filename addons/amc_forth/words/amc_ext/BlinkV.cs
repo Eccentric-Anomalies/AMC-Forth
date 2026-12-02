@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.AMCExt
 {
     [GlobalClass]
-    public partial class BlinkV : Forth.Words
+    public partial class BlinkV : Forth.BuiltInWord
     {
         public BlinkV(AMCForth forth, string wordset)
             : base(forth, wordset)

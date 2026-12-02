@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class Colon : Forth.Words
+    public partial class Colon : Forth.BuiltInWord
     {
         public int SmudgeAddress;
 

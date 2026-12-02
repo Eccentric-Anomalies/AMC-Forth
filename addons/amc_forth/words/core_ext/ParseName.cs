@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.CoreExt
 {
     [GlobalClass]
-    public partial class ParseName : Forth.Words
+    public partial class ParseName : Forth.BuiltInWord
     {
         public ParseName(AMCForth forth, string wordset)
             : base(forth, wordset)

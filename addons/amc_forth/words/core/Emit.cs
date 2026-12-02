@@ -4,7 +4,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class Emit : Forth.Words
+    public partial class Emit : Forth.BuiltInWord
     {
         public Emit(AMCForth forth, string wordset)
             : base(forth, wordset)

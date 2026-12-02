@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class BracketCare : Forth.Words
+    public partial class BracketCare : Forth.BuiltInWord
     {
         public BracketCare(AMCForth forth, string wordset)
             : base(forth, wordset)

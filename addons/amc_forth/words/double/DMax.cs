@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Double
 {
     [GlobalClass]
-    public partial class DMax : Forth.Words
+    public partial class DMax : Forth.BuiltInWord
     {
         public DMax(AMCForth forth, string wordset)
             : base(forth, wordset)

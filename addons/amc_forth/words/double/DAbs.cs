@@ -4,7 +4,7 @@ using Godot;
 namespace Forth.Double
 {
     [GlobalClass]
-    public partial class DAbs : Forth.Words
+    public partial class DAbs : Forth.BuiltInWord
     {
         public DAbs(AMCForth forth, string wordset)
             : base(forth, wordset)

@@ -1,4 +1,4 @@
-# AMC Forth Built-In Words (Ver. 1.2.2)
+# AMC Forth Built-In Words (Ver. 1.2.3)
 ## AMC EXT
 ### <a name="DotDebugQuote"></a>[.D&quot;](DotDebugQuote.md)
 
@@ -363,7 +363,7 @@
 
 ### <a name="UDotR"></a>[U.R](UDotR.md)
 
-### <a name="ULessThan"></a>[U&gt;](ULessThan.md)
+### <a name="UGreaterThan"></a>[U&gt;](UGreaterThan.md)
 
 ### <a name="Unused"></a>[UNUSED](Unused.md)
 

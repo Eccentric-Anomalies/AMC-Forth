@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.AMCExt
 {
     [GlobalClass]
-    public partial class ReverseV : Forth.Words
+    public partial class ReverseV : Forth.BuiltInWord
     {
         public ReverseV(AMCForth forth, string wordset)
             : base(forth, wordset)

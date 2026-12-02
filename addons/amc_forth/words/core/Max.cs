@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class Max : Forth.Words
+    public partial class Max : Forth.BuiltInWord
     {
         public Max(AMCForth forth, string wordset)
             : base(forth, wordset)

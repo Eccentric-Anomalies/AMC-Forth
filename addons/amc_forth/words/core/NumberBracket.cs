@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class NumberBracket : Forth.Words
+    public partial class NumberBracket : Forth.BuiltInWord
     {
         public NumberBracket(AMCForth forth, string wordset)
             : base(forth, wordset)

@@ -33,7 +33,7 @@ namespace Forth.CoreExt
         public True True;
         public Tuck Tuck;
         public UDotR UDotR;
-        public ULessThan ULessThan;
+        public UGreaterThan UGreaterThan;
         public Unused Unused;
         public Value Value;
         private const string Wordset = "CORE EXT";
@@ -65,7 +65,7 @@ namespace Forth.CoreExt
             True = new(_forth, Wordset);
             Tuck = new(_forth, Wordset);
             UDotR = new(_forth, Wordset);
-            ULessThan = new(_forth, Wordset);
+            UGreaterThan = new(_forth, Wordset);
             Unused = new(_forth, Wordset);
             Value = new(_forth, Wordset);
         }

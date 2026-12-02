@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class SemiColon : Forth.Words
+    public partial class SemiColon : Forth.BuiltInWord
     {
         public SemiColon(AMCForth forth, string wordset)
             : base(forth, wordset)

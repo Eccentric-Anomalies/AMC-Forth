@@ -4,7 +4,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class BracketTick : Forth.Words
+    public partial class BracketTick : Forth.BuiltInWord
     {
         public BracketTick(AMCForth forth, string wordset)
             : base(forth, wordset)

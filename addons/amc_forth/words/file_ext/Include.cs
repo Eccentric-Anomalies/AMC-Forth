@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.FileExt
 {
     [GlobalClass]
-    public partial class Include : Forth.Words
+    public partial class Include : Forth.BuiltInWord
     {
         public Include(AMCForth forth, string wordset)
             : base(forth, wordset)

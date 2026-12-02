@@ -10,7 +10,7 @@ using Godot;
 namespace Forth
 {
     [GlobalClass]
-    public partial class Words : Godot.RefCounted, IComparable<Words>
+    public partial class BuiltInWord : Godot.RefCounted, IComparable<BuiltInWord>
     {
         public AMCForth Forth;
         public Stack Stack;
@@ -41,7 +41,7 @@ namespace Forth
         private string _saltedName;
         protected string Salt = ""; // define BEFORE Name in overriding classes (if collision).
 
-        public Words(AMCForth forth, string wordset)
+        public BuiltInWord(AMCForth forth, string wordset)
         {
             Forth = forth;
             Stack = Forth.Stack;
@@ -69,7 +69,7 @@ namespace Forth
             return Forth.BuiltinNameDict.ContainsKey(name);
         }
 
-        public Words FromXt(int xt)
+        public BuiltInWord FromXt(int xt)
         {
             if (Forth.BuiltinXtDict.ContainsKey(xt))
             {
@@ -103,7 +103,7 @@ namespace Forth
             }
         }
 
-        public int CompareTo(Words x)
+        public int CompareTo(BuiltInWord x)
         {
             var comparer = new Comparer(CultureInfo.InvariantCulture);
             return comparer.Compare(Name, x.Name);

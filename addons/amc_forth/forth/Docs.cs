@@ -38,7 +38,7 @@ namespace Forth
             );
             file.StoreLine($"# AMC Forth Built-In Words (Ver. {Forth.Version.Ver})");
             var WordSetSet = new SortedSet<string>();
-            var WordsSet = new SortedSet<Words>();
+            var WordsSet = new SortedSet<BuiltInWord>();
             foreach (string name in _Forth.AllBuiltinNames)
             {
                 var word = _Forth.BuiltinFromName(name);
@@ -49,7 +49,7 @@ namespace Forth
             {
                 var word_set_dir = set.ToLower().Replace(" ", "_");
                 file.StoreLine($"## {set}");
-                foreach (Words word in WordsSet)
+                foreach (BuiltInWord word in WordsSet)
                 {
                     if (word.WordSet == set)
                     {

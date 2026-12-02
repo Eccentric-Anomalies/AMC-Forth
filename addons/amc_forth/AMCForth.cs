@@ -47,15 +47,15 @@ public partial class AMCForth : Godot.RefCounted
     public const uint BuiltInXtXMask = 0x020000000;
 
     // Built-in name management
-    public Dictionary<string, Words> BuiltinNameDict = new();
-    public Dictionary<int, Words> BuiltinXtDict = new();
+    public Dictionary<string, BuiltInWord> BuiltinNameDict = new();
+    public Dictionary<int, BuiltInWord> BuiltinXtDict = new();
     public List<string> AllBuiltinNames
     {
         get => new(BuiltinNameDict.Keys);
     }
 
     // Get builtin word implementation from its name
-    public Words BuiltinFromName(string name)
+    public BuiltInWord BuiltinFromName(string name)
     {
         if (BuiltinNameDict.ContainsKey(name))
         {

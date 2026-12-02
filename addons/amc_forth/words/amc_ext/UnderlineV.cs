@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.AMCExt
 {
     [GlobalClass]
-    public partial class UnderlineV : Forth.Words
+    public partial class UnderlineV : Forth.BuiltInWord
     {
         public UnderlineV(AMCForth forth, string wordset)
             : base(forth, wordset)

@@ -4,7 +4,7 @@ using Godot.Collections;
 namespace Forth.Tools
 {
     [GlobalClass]
-    public partial class Question : Forth.Words
+    public partial class Question : Forth.BuiltInWord
     {
         public Question(AMCForth forth, string wordset)
             : base(forth, wordset)

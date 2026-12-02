@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class Depth : Forth.Words
+    public partial class Depth : Forth.BuiltInWord
     {
         public Depth(AMCForth forth, string wordset)
             : base(forth, wordset)

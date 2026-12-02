@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.CoreExt
 {
     [GlobalClass]
-    public partial class Marker : Forth.Words
+    public partial class Marker : Forth.BuiltInWord
     {
         public Marker(AMCForth forth, string wordset)
             : base(forth, wordset)

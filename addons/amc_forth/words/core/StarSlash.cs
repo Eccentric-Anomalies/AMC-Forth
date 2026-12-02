@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class StarSlash : Forth.Words
+    public partial class StarSlash : Forth.BuiltInWord
     {
         public StarSlash(AMCForth forth, string wordset)
             : base(forth, wordset)

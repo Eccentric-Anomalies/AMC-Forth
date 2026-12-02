@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class Comma : Forth.Words
+    public partial class Comma : Forth.BuiltInWord
     {
         public Comma(AMCForth forth, string wordset)
             : base(forth, wordset)

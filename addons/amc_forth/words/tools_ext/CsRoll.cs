@@ -4,7 +4,7 @@ using Godot.Collections;
 namespace Forth.ToolsExt
 {
     [GlobalClass]
-    public partial class CsRoll : Forth.Words
+    public partial class CsRoll : Forth.BuiltInWord
     {
         public CsRoll(AMCForth forth, string wordset)
             : base(forth, wordset)

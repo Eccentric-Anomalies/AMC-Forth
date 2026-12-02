@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.CoreExt
 {
     [GlobalClass]
-    public partial class BufferColon : Forth.Words
+    public partial class BufferColon : Forth.BuiltInWord
     {
         public BufferColon(AMCForth forth, string wordset)
             : base(forth, wordset)

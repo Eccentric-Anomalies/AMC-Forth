@@ -5,7 +5,7 @@ using Godot;
 namespace Forth.AMCExt
 {
     [GlobalClass]
-    public partial class DotDebugQuote : Forth.Words
+    public partial class DotDebugQuote : Forth.BuiltInWord
     {
         public DotDebugQuote(AMCForth forth, string wordset)
             : base(forth, wordset)

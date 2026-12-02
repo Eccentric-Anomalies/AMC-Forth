@@ -3,7 +3,7 @@ using Godot;
 namespace Forth.Core
 {
     [GlobalClass]
-    public partial class Count : Forth.Words
+    public partial class Count : Forth.BuiltInWord
     {
         public Count(AMCForth forth, string wordset)
             : base(forth, wordset)
